@@ -34,19 +34,6 @@ CLIP fine-tuned on synthetic outfit data.
 ### 4. LLM explanations
 Scores and prices are computed in Python. The LLM (Qwen2.5) only writes the justification, which limits hallucinations.
 
-## 🏗️ Architecture
-
-```
-[Architecture diagram here: docs/architecture.png]
-```
-
-## 📊 Results
-
-| Model | [Metric] | [Metric] |
-|---|---|---|
-| CLIP baseline | [..] | [..] |
-| RQ-VAE + Mini-GPT | [..] | [..] |
-
 ## 🛠️ Tech stack
 
 Python · PyTorch · OpenCLIP / FashionCLIP · Hugging Face · FAISS · FastAPI · SerpAPI · Pandas · NumPy
